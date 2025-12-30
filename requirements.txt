@@ -3,5 +3,5 @@ streamlit-drawable-canvas
 torch
 torchvision
 numpy
-opencv-python
+opencv-python-headless
 matplotlib
